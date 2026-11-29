@@ -10,7 +10,7 @@ A background in architecture shapes how I approach system design.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aleksandar-todorov-16a440160/)
  
-#### Recent work on Lettuce
- 
-<!-- live:start -->
-<!-- live:end -->
+#### Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
