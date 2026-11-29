@@ -18,7 +18,7 @@ jobs:
           GITHUB_USERNAME: "a-TODO-rov"
           GITHUB_TOKEN: ${{ secrets.ACTIVITY_TOKEN }}
           EVENT_LIMIT: 8
-          IGNORE_EVENTS: '["WatchEvent","StarEvent","ForkEvent","CreateEvent","PublicEvent","GollumEvent","RepositoryEvent"]'
-          EVENT_TEMPLATE: "{action} {subject} {number} in [{repo}]({url}) · {date}"
+          IGNORE_EVENTS: '["PushEvent","WatchEvent","StarEvent","ForkEvent","CreateEvent","PublicEvent","GollumEvent","RepositoryEvent"]'
+          EVENT_TEMPLATE: "{action} {subject} {number} {verb} [{repo}]({url}) · {date}"
           COMMIT_MESSAGE: "Update recent activity"
           DRY_RUN: true
