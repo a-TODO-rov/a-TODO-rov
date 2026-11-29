@@ -1,5 +1,3 @@
-### Aleksandar Todorov
-
 Senior backend engineer in the Java ecosystem, currently maintaining
 [Lettuce](https://github.com/redis/lettuce), the Java client for Redis, at Redis.
 
